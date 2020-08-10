@@ -28,5 +28,7 @@ I've created a Conda Env and installed Anaconda in it to be able to use Jupyter 
 
 - [https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f89287130](https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f89287130) Tutorial to install CUDA on Ubuntu
 
+Then you can just follow the official guide to set up Tensorflow!
+
 
 
