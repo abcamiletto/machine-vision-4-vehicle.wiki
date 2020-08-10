@@ -6,7 +6,8 @@ In this wiki youcan find the Roadmap i'm following to build up this project!
 ## References
 Here you can find everything i thought might be helpful!
 
-In the Network Architecture area it seems to be a good idea to create something inspired to [SegNet](https://arxiv.org/pdf/1511.00561.pdf)
+
+Main publications given in the lectures [SegNet](https://arxiv.org/pdf/1511.00561.pdf), [FCN](https://arxiv.org/pdf/1411.4038.pdf), [DilatedConv](https://arxiv.org/pdf/1511.07122.pdf)
 
 ### Main datasets available
 Inside the parenthesis there are the main tasks i'm looking into.
