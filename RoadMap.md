@@ -15,6 +15,10 @@ Inside the parenthesis there are the main tasks i'm looking into.
 2. http://apolloscape.auto/scene.html (scene parsing or instance segmentation)
 3. https://www.cityscapes-dataset.com (instance segmentation)
 
+#### Berkeley Deep Drive Dataset
+
+That's the dataset i choose. It's fairly recent (2020) and it's big enough for anything i think (almost 2TB). In the instance segmentation area, there are over 8k images with with pixel-level and rich instance-level annotations. The driving conditions, camera angle and daytime are crazy different and provides an interesting dataset to train from.
+
 ### Repo References
 Right below there's interesting stuff i found googling for a while
  - [https://github.com/mrgloom/awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) Big repositories of implementations in different framework of segmentation tasks of different genres.
