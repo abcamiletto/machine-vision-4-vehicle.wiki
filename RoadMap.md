@@ -7,7 +7,7 @@ In this wiki youcan find the Roadmap i'm following to build up this project!
 ## References
 Here you can find everything i thought might be helpful!
 
- - [Recent paper](https://arxiv.org/abs/2007.00047) on instance segmentation State of the Art
+ - [Survey paper](https://arxiv.org/abs/2007.00047) on instance segmentation State of the Art (2020)
  - [Stanford Lecture](https://www.youtube.com/watch?v=nDPWywWRIRo) on Object Detection and Segmentation.
  - [Mask-RCNN paper](https://arxiv.org/abs/1703.06870) and eventually this explanation [video](https://www.youtube.com/watch?v=4tkgOzQ9yyo&t=13s)
 
