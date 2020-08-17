@@ -1,4 +1,5 @@
 
+
 # Machine Vision for Autonomous Vehicles
 In this wiki youcan find the Roadmap i'm following to build up this project!
 
@@ -12,20 +13,23 @@ Main publications given in the lectures [SegNet](https://arxiv.org/pdf/1511.0056
 ### Main datasets available
 Inside the parenthesis there are the main tasks i'm looking into.
       
-1. **https://bdd-data.berkeley.edu/** (road object detection or instance segmentation)
+1. https://bdd-data.berkeley.edu/ (road object detection or instance segmentation)
 2. http://apolloscape.auto/scene.html (scene parsing or instance segmentation)
-3. https://www.cityscapes-dataset.com (instance segmentation)
+3. **https://www.cityscapes-dataset.com** (instance segmentation)
 
 #### Berkeley Deep Drive Dataset
 
 That's the dataset i choose. It's fairly recent (2020) and it's big enough for anything i think (almost 2TB). In the instance segmentation area, there are over 8k images with with pixel-level and rich instance-level annotations. The driving conditions, camera angle and daytime are crazy different and provides an interesting dataset to train from.
 
+#### Cityscapes
+That's the chosen one: BDD seemed promising at first but there's still work to be done (according to the authors). I'm not sure wheter or not there is a ground throuth avaible for *instance* segmentation because at the time it was still a bit unclear to me what i was gonna do and what i needed. If i had to guess i'd say it's not possibile.
+
+Aside from that, a big thing that led me in choosing Cityscape it's the fact that it's a well established dataset with some confirmed results (as it can be seen [here](https://paperswithcode.com/sota/instance-segmentation-on-cityscapes)) so in the end i had a benchmark to compare my results.
+
 ### Repo References
 Right below there's interesting stuff i found googling for a while
- - [https://github.com/mrgloom/awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) Big repositories of implementations in different framework of segmentation tasks of different genres.
+
  - [https://github.com/lsh1994/keras-segmentation](https://github.com/lsh1994/keras-segmentation) Really simple implementation of main CNN architectures, might be useful to start from here.
- - [https://github.com/divamgupta/image-segmentation-keras](https://github.com/divamgupta/image-segmentation-keras) Same as before, but it's a better work overall so it might be an overkill.
- - [https://github.com/TheMoskowitz/Semantic_Segmentation_for_Autonomous_Driving](https://github.com/TheMoskowitz/Semantic_Segmentation_for_Autonomous_Driving) cool implementation, really similar to what i wanna do.
 
 ### Setup
 
