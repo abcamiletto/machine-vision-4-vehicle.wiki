@@ -22,6 +22,7 @@ Here you can find everything i thought might be helpful!
  - [Survey paper](https://arxiv.org/abs/2007.00047) on instance segmentation State of the Art (2020)
  - [Stanford Lecture](https://www.youtube.com/watch?v=nDPWywWRIRo) on Object Detection and Segmentation.
  - [Mask-RCNN paper](https://arxiv.org/abs/1703.06870) and eventually this explanation [video](https://www.youtube.com/watch?v=4tkgOzQ9yyo&t=13s)
+ - [Faster-RCNN paper](https://arxiv.org/abs/1506.01497)
 
 Main publications given in the lectures [SegNet](https://arxiv.org/pdf/1511.00561.pdf), [FCN](https://arxiv.org/pdf/1411.4038.pdf), [DilatedConv](https://arxiv.org/pdf/1511.07122.pdf)
 
@@ -53,6 +54,4 @@ I've created a Conda Env and installed Anaconda in it to be able to use Jupyter 
 - [https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f89287130](https://medium.com/@exesse/cuda-10-1-installation-on-ubuntu-18-04-lts-d04f89287130) Tutorial to install CUDA on Ubuntu
 
 Then you can just follow the official guide to set up Tensorflow!
-
-
 
