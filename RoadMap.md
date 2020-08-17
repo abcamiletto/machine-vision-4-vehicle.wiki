@@ -22,7 +22,7 @@ Here you can find everything i thought might be helpful!
  - [Survey paper](https://arxiv.org/abs/2007.00047) on instance segmentation State of the Art (2020)
  - [Stanford Lecture](https://www.youtube.com/watch?v=nDPWywWRIRo) on Object Detection and Segmentation.
  - [Mask-RCNN paper](https://arxiv.org/abs/1703.06870) and eventually this explanation [video](https://www.youtube.com/watch?v=4tkgOzQ9yyo&t=13s)
- - [Faster-RCNN paper](https://arxiv.org/abs/1506.01497) and thic interesting [article](https://towardsdatascience.com/faster-r-cnn-object-detection-implemented-by-keras-for-custom-data-from-googles-open-images-125f62b9141a) regarding it
+ - [Faster-RCNN paper](https://arxiv.org/abs/1506.01497) and these interesting articles  ([1](https://towardsdatascience.com/faster-r-cnn-object-detection-implemented-by-keras-for-custom-data-from-googles-open-images-125f62b9141a),  [2](https://lilianweng.github.io/lil-log/2017/12/31/object-recognition-for-dummies-part-3.html)) regarding it
 
 
 Main publications given in the lectures [SegNet](https://arxiv.org/pdf/1511.00561.pdf), [FCN](https://arxiv.org/pdf/1411.4038.pdf), [DilatedConv](https://arxiv.org/pdf/1511.07122.pdf)
