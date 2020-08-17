@@ -3,6 +3,18 @@
 # Machine Vision for Autonomous Vehicles
 In this wiki youcan find the Roadmap i'm following to build up this project!
 
+The final goal will be to achieve Instance Segmentation with a custom implementation of a *Mark-RCNN* network.
+
+## Roadmap
+In order to achieve a good Instance Segmentation we have to be able to be pretty good at two main tasks:
+
+ 1. **Object Detection**
+That's not easy at all. We could say that there are 3 main architecture that achieve an almost *state of the art* level of accuracy: *Yolo*, *SSD*, and *Faster-RCNN*
+The last one is surely the more complex one, but it's the one we're going to implement. Why? Because it's a piece of the *Mask-RCNN* architecture we'd like to implement at the end of the project.
+ 2. **Semantic Segmentation**
+This task can be achieved mainly with 2 types of approach: *Fully Convolutional Networks (FCN)* and *Decovolution Architecture*
+The one we need is the FCN one.
+
 
 ## References
 Here you can find everything i thought might be helpful!
