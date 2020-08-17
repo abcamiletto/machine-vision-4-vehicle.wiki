@@ -7,6 +7,7 @@ In this wiki youcan find the Roadmap i'm following to build up this project!
 ## References
 Here you can find everything i thought might be helpful!
 
+Main article i looked into is [this one](https://arxiv.org/abs/2007.00047) from semi-unknown researchers, despite that, it seemed to match what i already knew from other sources so i ended up trusting it.
 
 Main publications given in the lectures [SegNet](https://arxiv.org/pdf/1511.00561.pdf), [FCN](https://arxiv.org/pdf/1411.4038.pdf), [DilatedConv](https://arxiv.org/pdf/1511.07122.pdf)
 
